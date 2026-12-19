@@ -1,0 +1,130 @@
+import type { StudioPalette } from '@/features/studio/types';
+
+export const STUDIO_PALETTES: StudioPalette[] = [
+    {
+        id: 'terracotta-sanctuary',
+        name: 'Terracotta Sanctuary',
+        shonaPillar: 'Nakiso',
+        subtitle: 'Warm earthiness balanced with sculptural plaster',
+        description:
+            'Grounded in hand-troweled limewash and sun-baked clay tones, this palette brings quiet warmth and tactile depth to living and dining spaces.',
+        swatches: [
+            {
+                id: 'alabaster',
+                name: 'Alabaster',
+                hex: '#FAF8F5',
+                material: 'Mineral Limewash',
+                finish: 'Velvet Matte',
+                role: 'Primary walls & ceilings to amplify natural daylight',
+            },
+            {
+                id: 'sand',
+                name: 'Sand',
+                hex: '#E5DFD5',
+                material: 'Belgian Linen',
+                finish: 'Raw Weave',
+                role: 'Drapery, upholstery, and soft architectural layering',
+            },
+            {
+                id: 'terracotta',
+                name: 'Terracotta',
+                hex: '#9E5A40',
+                material: 'Kiln-Fired Clay',
+                finish: 'Hand-Burnished',
+                role: 'Statement joinery, ceramic vessels, and focal accents',
+            },
+            {
+                id: 'obsidian',
+                name: 'Obsidian',
+                hex: '#1C1917',
+                material: 'Ebonized Steel',
+                finish: 'Brushed Satin',
+                role: 'Window frames, lighting hardware, and grounding lines',
+            },
+        ],
+    },
+    {
+        id: 'artisan-timber',
+        name: 'Artisan Timber',
+        shonaPillar: 'Mhizha',
+        subtitle: 'Celebrating grain, joinery, and honest craft',
+        description:
+            'Built for spaces that honor the hand of the maker—pairing rich umber woods with travertine stone and soft, unbleached textiles.',
+        swatches: [
+            {
+                id: 'linen',
+                name: 'Linen',
+                hex: '#F3EFEA',
+                material: 'Honed Travertine',
+                finish: 'Open-Pore Matte',
+                role: 'Fireplace surrounds, plinths, and bathroom surfaces',
+            },
+            {
+                id: 'clay',
+                name: 'Clay',
+                hex: '#C8B6A6',
+                material: 'Smoked Oak',
+                finish: 'Wire-Brushed Oil',
+                role: 'Wide-plank flooring and bespoke cabinetry fronts',
+            },
+            {
+                id: 'umber',
+                name: 'Umber',
+                hex: '#5C4D42',
+                material: 'Saddle Leather',
+                finish: 'Full-Grain Natural',
+                role: 'Dining seating, pulls, and heirloom lounge pieces',
+            },
+            {
+                id: 'obsidian-craft',
+                name: 'Obsidian',
+                hex: '#1C1917',
+                material: 'Aged Bronze',
+                finish: 'Living Patina',
+                role: 'Cabinet hardware, tapware, and architectural lamps',
+            },
+        ],
+    },
+    {
+        id: 'quiet-retreat',
+        name: 'Quiet Retreat',
+        shonaPillar: 'Rugare',
+        subtitle: 'Restorative minimalism designed for stillness',
+        description:
+            'Soft tonal shifts reduce visual noise and create a calming sanctuary ideal for bedrooms, reading nooks, and spa-inspired suites.',
+        swatches: [
+            {
+                id: 'alabaster-quiet',
+                name: 'Alabaster',
+                hex: '#FAF8F5',
+                material: 'Bouclé Wool',
+                finish: 'Plush Looped',
+                role: 'Accent chairs, throws, and acoustic softness',
+            },
+            {
+                id: 'linen-quiet',
+                name: 'Linen',
+                hex: '#F3EFEA',
+                material: 'Tadelakt Plaster',
+                finish: 'Silky Sealed',
+                role: 'Seamless walls and restorative wet-room finishes',
+            },
+            {
+                id: 'clay-quiet',
+                name: 'Clay',
+                hex: '#C8B6A6',
+                material: 'Natural Rattan',
+                finish: 'Hand-Woven',
+                role: 'Screens, pendant diffusers, and bedside textures',
+            },
+            {
+                id: 'umber-quiet',
+                name: 'Umber',
+                hex: '#5C4D42',
+                material: 'Walnut Timber',
+                finish: 'Low-Sheen Wax',
+                role: 'Low-profile bed frames and floating shelving',
+            },
+        ],
+    },
+];

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alabaster: #FAF8F5;
+  --color-linen: #F3EFEA;
+  --color-sand: #E5DFD5;
+  --color-clay: #C8B6A6;
+  --color-terracotta: #9E5A40;
+  --color-umber: #5C4D42;
+  --color-obsidian: #1C1917;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-alabaster);
+    color: var(--color-obsidian);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: var(--color-terracotta);
+    color: var(--color-alabaster);
+  }
+}
